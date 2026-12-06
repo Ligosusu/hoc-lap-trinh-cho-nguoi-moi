@@ -1,5 +1,7 @@
 # Học lập trình cho người mới
 
+> **English summary:** This repository is a Vietnamese self-study path for programming beginners, with 10 foundational Python lessons and 10 JavaScript lessons covering syntax, data, debugging, files, DOM, and async projects. It is for learners who want runnable examples, exercises, and reference solutions at a gradual pace. The new advanced chapters (21–30) extend that material with problem decomposition, data structures and complexity, Git branches and review, testing, debugging, modularity and maintainability, APIs and error handling, SQL and data modeling, security fundamentals, and deployment and observability.
+
 Tài liệu tự học tiếng Việt, gồm **10 bài Python và 10 bài JavaScript**. Mỗi bài là một tệp Markdown độc lập, có mục tiêu, giải thích, ví dụ có thể chạy hoặc mở, bài tập cụ thể, lời giải tham khảo và phần tự kiểm tra. Nội dung được viết ngắn gọn theo lộ trình tăng dần, không yêu cầu học nhanh hay ghi nhớ mọi thứ ngay.
 
 ## Mục lục
@@ -85,3 +87,19 @@ Bạn có thể học một bài trong nhiều buổi, quay lại giữa các ch
 ## Về tài liệu
 
 Các ví dụ và bài tập được viết mới cho kho học tập này, giữ nhỏ để người mới có thể chạy, sửa và quan sát. Lời giải là một cách làm tham khảo chứ không phải cách duy nhất. Môi trường và giao diện terminal có thể khác đôi chút tùy hệ điều hành.
+
+
+## Chương nâng cao (21–30)
+
+Mười chương dưới đây nối tiếp lộ trình nền tảng Python và JavaScript. Mỗi chương là tài liệu Markdown độc lập, có ví dụ, bài tập, lời giải và checklist để tự kiểm tra.
+
+21. [Phân rã bài toán](nang-cao/21-phan-ra-bai-toan.md) — Làm rõ yêu cầu, đầu vào/đầu ra, giả định, trường hợp biên và chuyển ý tưởng thành thuật toán.
+22. [Cấu trúc dữ liệu và độ phức tạp](nang-cao/22-cau-truc-du-lieu-do-phuc-tap.md) — Chọn list, set, dict/Map theo thao tác và ước lượng Big O, thời gian lẫn bộ nhớ.
+23. [Git branch và review](nang-cao/23-git-branch-review.md) — Làm việc theo nhánh, kiểm tra diff, viết commit/PR rõ ràng và trao đổi review có căn cứ.
+24. [Testing](nang-cao/24-testing.md) — Thiết kế ca kiểm thử thường, biên và lỗi; dùng unittest hoặc assert để kiểm tra hành vi lặp lại.
+25. [Debugging có phương pháp](nang-cao/25-debugging-co-phuong-phap.md) — Tái hiện lỗi, đọc traceback, kiểm tra giả thuyết và xác nhận bản sửa an toàn.
+26. [Modularity và maintainability](nang-cao/26-modularity-maintainability.md) — Tách trách nhiệm, thiết kế giao diện nhỏ, refactor từng bước và giữ mã dễ hiểu.
+27. [API và xử lý lỗi](nang-cao/27-api-va-xu-ly-loi.md) — Định nghĩa hợp đồng HTTP/JSON, status, xác thực dữ liệu và phản hồi lỗi hữu ích.
+28. [SQL và mô hình dữ liệu](nang-cao/28-sql-va-mo-hinh-du-lieu.md) — Thiết kế bảng, khóa, ràng buộc, quan hệ và truy vấn SQL có tham số.
+29. [Nền tảng bảo mật](nang-cao/29-nen-tang-bao-mat.md) — Bảo vệ ranh giới dữ liệu, quyền truy cập, bí mật, log và tránh các lỗi phổ biến.
+30. [Deployment và observability](nang-cao/30-deployment-observability.md) — Chuẩn bị phát hành, cấu hình, logs/metrics, health check và quy trình rollback.
